@@ -60,7 +60,7 @@ pipeline {
                 script {
                     def ec2Instance = "ubuntu@13.53.175.11"
 
-                    sshagent(['ec2-server-key']) {
+                    sshagent(['aws-ec2-ssh']) {
 
                         sh """
                             scp -o StrictHostKeyChecking=no \

@@ -94,14 +94,16 @@ pipeline {
                         )
                     ]) {
                         sh '''
-                            git config user.email "jenkins@example.com"
-                            git config user.name "jenkins"
+                          git config user.email "jenkins@example.com"
+                          git config user.name "jenkins"
 
-                            git add app/package.json
+                          git add app/package.json
 
-                            git commit -m "ci: version bump" || echo "No changes to commit"
+                          git commit -m "ci: version bump" || echo "No changes to commit"
 
-                            git push origin HEAD:main
+                          echo "Pushing version update to branch: ${BRANCH_NAME}"
+
+                          git push origin HEAD:${BRANCH_NAME}
                         '''
                     }
                 }

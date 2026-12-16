@@ -1,7 +1,8 @@
+
 services:
-  version: '3.8'
-  services:
-    aws-exercises:
-      image: ${IMAGE}
-      ports:
-        - 3000:3000
+  aws-exercises:
+    image: ${IMAGE}
+    container_name: aws-exercises
+    ports:
+      - "80:3000"
+    restart: unless-stopped

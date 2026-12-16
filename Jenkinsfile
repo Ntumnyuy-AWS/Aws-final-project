@@ -90,7 +90,7 @@ pipeline {
                     withCredentials([
                         gitUsernamePassword(
                             credentialsId: 'github-credentials',
-                            gitToolName: 'Default'
+                            gitToolName: 'Git'
                         )
                     ]) {
                         sh '''

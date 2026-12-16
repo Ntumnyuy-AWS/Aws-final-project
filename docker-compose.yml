@@ -1,0 +1,7 @@
+services:
+  version: '3.8'
+  services:
+    aws-exercises:
+      image: ${IMAGE}
+      ports:
+        - 3000:3000

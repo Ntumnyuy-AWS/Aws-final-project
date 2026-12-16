@@ -1,3 +1,4 @@
+
 <html lang="en">
 <style>
     .container {
@@ -9,6 +10,8 @@
         height: 187px;
         display: block;
         margin-bottom: 20px;
+        float: left;
+        margin-right: 30px;
     }
     hr {
         width: 400px;
@@ -17,35 +20,43 @@
     h3 {
         display: inline-block;
     }
-
-    img {
-        float: left;
-        margin-right: 30px;
-    }
     .member {
         margin: 30px 0;
     }
+    .environment {
+        background-color: #d1fae5;
+        color: #065f46;
+        padding: 12px;
+        border-radius: 6px;
+        font-weight: bold;
+        margin-bottom: 25px;
+    }
 </style>
 <body>
-    <div class='container' id='container'>
-        <h1>List of projects team is working on</h1>
-        <div class="member">
-            <img src='profile-picture-andrea' alt="user-profile">
-            <span>Name: </span><h3>Andrea Hill</h3>
-            <hr />
-            <span>Role: </span><h3>DevOps engineer</h3>
-            <hr />
-            <span>Projects: </span><h3>AWS migration, Backup Automation</h3>
-        </div>
+<div class='container' id='container'>
+    <h1>List of projects team is working on</h1>
 
-        <div class="member">
-            <img src='profile-picture-ari' alt="user-profile">
-            <span>Name: </span><h3>Ari Baker</h3>
-            <hr />
-            <span>Role: </span><h3>Software developer</h3>
-            <hr />
-            <span>Projects: </span><h3>Online Shop, ERP Software</h3>
-        </div>
+    <div class="environment">
+        DEVELOPMENT ENVIRONMENT - DEVELOP BRANCH
     </div>
+
+    <div class="member">
+        <img src='profile-picture-andrea' alt="user-profile">
+        <span>Name: </span><h3>Andrea Hill</h3>
+        <hr />
+        <span>Role: </span><h3>DevOps engineer</h3>
+        <hr />
+        <span>Projects: </span><h3>AWS migration, Backup Automation</h3>
+    </div>
+
+    <div class="member">
+        <img src='profile-picture-ari' alt="user-profile">
+        <span>Name: </span><h3>Ari Baker</h3>
+        <hr />
+        <span>Role: </span><h3>Software developer</h3>
+        <hr />
+        <span>Projects: </span><h3>Online Shop, ERP Software</h3>
+    </div>
+</div>
 </body>
 </html>
